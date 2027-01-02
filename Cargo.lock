@@ -1999,9 +1999,9 @@ checksum = "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
 
 [[package]]
 name = "heifer"
-version = "1.10.0"
+version = "1.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e4ed6b3d253d0229c2c84737d658da9b362cafa73b79480a80ff13114d88eefb"
+checksum = "5355a2f651b4b217451b3df2f21f7d8ef58084270c8beb930de1cf5cfbeb6063"
 dependencies = [
  "heifer-core",
  "heifer-isobmff",
@@ -2011,31 +2011,48 @@ dependencies = [
 
 [[package]]
 name = "heifer-core"
+version = "1.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "196ab46694f26a17c2d17f3abdbe959438611858dd013c884728c63d21f689bf"
+
+[[package]]
+name = "heifer-deflate"
 version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1e17bb0a63bdfa5a72a62f62dd3ae77171adf07b7e437e24e59bf527c8b78537"
+checksum = "65c2c58df9c6c4d0f14b03138aa9a2b329c0c773381239bc7b54cedf6177c199"
 
 [[package]]
 name = "heifer-isobmff"
-version = "1.10.0"
+version = "1.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5bb15b870be8300f15a35d973165febb2379dbd2ea7bed264470e0a6b2fe6d95"
+checksum = "eb2e083f7c07e6abb979de996bbb206e050a44abb9c0e691c12c80d529c95a22"
+
+[[package]]
+name = "heifer-jpeg"
+version = "1.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "da00bd49d8589efcc22905b2dceddbe92ad534c1450a46e85e58b0bb316f954a"
+dependencies = [
+ "heifer-core",
+]
 
 [[package]]
 name = "heifer-tiff"
-version = "1.0.0"
+version = "1.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9e500234a0a65b701cebe52e7861a7504581b7dd4d60524f5fb19a0d3a65474a"
+checksum = "c94fe86568904ba5c027aad8d6c2ec0f39ab13fc44513003a6f1f6bdfb6a4de3"
 dependencies = [
  "heifer-core",
+ "heifer-deflate",
+ "heifer-jpeg",
  "heifer-webp-dec",
 ]
 
 [[package]]
 name = "heifer-webp-dec"
-version = "1.0.0"
+version = "1.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a880c460278728918ab8cf8de583dfd111fa397214c8210a268e2fe43192741b"
+checksum = "10e19e00111541ff875ae0d826e322308b30aa7d06ce357388d7c3842ccdf026"
 dependencies = [
  "heifer-core",
 ]
